@@ -32,7 +32,7 @@ Therefore I recommend you push only gently when applying the strips on conductiv
 If a part of your led strip doesn't work after it has been mounted on conductive material, it
 often helps if you gently lift of the strip a bit in the area where the strip stops working.
 
-__Connecting segments of led strip--
+__Connecting segments of led strip__
 
 Led strips with WS2811 and WS2811 can easily be connected in a daisy chain fashion by
 connecting the VCC, GND and Data lines of the ends of the 2 segments.
