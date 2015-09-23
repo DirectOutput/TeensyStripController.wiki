@@ -11,3 +11,13 @@ Example:
 
 * 500 (leds) * 30 microsconds= 15000 microseconds.
 * 1000000 / 15000 = 66 Hz max update frequency (try to stay well above 30hz with your setup).
+
+Installation of the Firmware
+----------------------------
+The lastest stable firmware for the TeensyStripController can be downloaded from https://github.com/DirectOutput/TeensyStripController/releases
+
+The Teensy loader app used to install the firmware can be downloaded from: https://www.pjrc.com/teensy/loader_xp.html (You only need the loader tool, there is no need to install the IDE if you are not planning to edit/compile/install your own firmware version).
+
+Follow the instructions on the page with the Teensy loader app to install the downloaded firmware on your Teensy.
+
+If the board is not recognized by DOF after the firmware installation, you might need to power cycle the board.
