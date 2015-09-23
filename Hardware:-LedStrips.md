@@ -26,4 +26,8 @@ Leds strips can get quite warm if bright colors (e.g. white) are shown for a whi
 __Applying the led strips on conductive material__
 
 Be careful when applying the led strips on conductive material. "Officially" they are isolated on their bottom side, however from experience I can tell that this isolation is not always working.
-Therefore I recommend you push only gently when applying the strips on conductive material. Even better is to have some additional non conductive layer beneath the led strip (Scotch tape worked well for me)
+
+Therefore I recommend you push only gently when applying the strips on conductive material. Even better is to have some additional non conductive layer beneath the led strip (Scotch tape worked well for me).
+
+If a part of your led strip doesn't work after it has been mounted on conductive material, it
+often helps if you gently lift of the strip a bit in the area where the strip stops working.
