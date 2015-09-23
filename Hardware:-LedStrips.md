@@ -31,3 +31,14 @@ Therefore I recommend you push only gently when applying the strips on conductiv
 
 If a part of your led strip doesn't work after it has been mounted on conductive material, it
 often helps if you gently lift of the strip a bit in the area where the strip stops working.
+
+__Connecting segments of led strip--
+
+Led strips with WS2811 and WS2811 can easily be connected in a daisy chain fashion by
+connecting the VCC, GND and Data lines of the ends of the 2 segments.
+
+From personal experience I recommend the following when connecting those strips:
+* The strips have some protective coating on them which also covers the solder pads of the strips. This makes soldering a bit more difficult than necessary. Therefore it is best if this coatings is removed from the pads before soldering. Some sanding paper or even a Dremel works great to remove the coating. After the coating has been removed the now clean copper is clearly visible.
+* After the the coating has been removed it helps if you apply some solder to the pads of
+the strips as well as to the ends of the wires you want to use for the connection before actually connecting them.
+* After the solder has been applied, connecting the strips is easy by simply holding the end of the wire on to the right pad and using the solder iron to heat up the connection point until the solder is molten again and the wire is properly connected to the strip.
