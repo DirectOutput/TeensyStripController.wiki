@@ -14,9 +14,10 @@ WS2811/WS2812 based led strips are a bit picky when it comes to power supply.
 First of all, your power supply has to be strong enough. The strips operate on 5 volts and will
 consume up to 60mA per RGB-led. That doesn't sound like much, but it adds up fast. E.g. 1
 meter of strip with 60 leds will need up to 3.6A. 
-If you use a lot of leds, make sure you inject power within you strip as well. I recommend you
+
+If you use a lot of leds, make sure you inject power within you strips as well. I recommend to
 inject power at least after every 150-200 leds. Good spots to inject power are both ends of
-your leds and if you connect several segments of led strip also on the joints between the led
+your ledstrips and if you connect several segments of led strip also on the joints between the led
 strips.
 
 __Heat__
