@@ -20,7 +20,7 @@ inject power at least after every 150-200 leds. Good spots to inject power are b
 your ledstrips and if you connect several segments of led strip also on the joints between the led
 strips.
 
-Dont use thin wires to inject power. Depending on the number of leds quite a few A are transported through the cabling. If the wires are to thing voltage drops can occur (leads to unreliable operation) and the wire can get hot. 
+Dont use thin wires to inject power. Depending on the number of leds quite a few A are transported through the cabling. If the wires are to thin voltage drops can occur (leads to unreliable operation) and the wire can get hot. 
 
 __Heat__
 
