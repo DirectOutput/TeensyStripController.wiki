@@ -37,7 +37,7 @@ often helps if you gently lift of the strip a bit in the area where the strip st
 
 __Connecting segments of led strip__
 
-Led strips with WS2811 and WS2811 can easily be connected in a daisy chain fashion by
+Led strips with WS2811 and WS2812 can easily be connected in a daisy chain fashion by
 connecting the VCC, GND and Data lines of the ends of the 2 segments.
 
 From personal experience I recommend the following when connecting those strips:
